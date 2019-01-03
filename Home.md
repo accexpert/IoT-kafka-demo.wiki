@@ -1,5 +1,5 @@
 ### Project description:
-IoT device connected to cloud (simulator).
+IoT devices connected to cloud (simulator).
 
 ### Project details:
 * Simulate a grid of digital electrical power consumption for smart homes.
